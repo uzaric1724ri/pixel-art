@@ -1,6 +1,6 @@
 import { useAuthStore } from '@/stores/auth'
 
-const BASE_URL = 'https://pixeldraw.cituljko.pp.ua/api'
+const BASE_URL = 'http://localhost:3000/api'
 
 export class ApiError extends Error {
   code: string
